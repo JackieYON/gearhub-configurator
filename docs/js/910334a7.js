@@ -1,0 +1,1 @@
+import{CommonMs8KPan1080 as o}from"./1bb32947.js";import"./126801b3.js";import"./index.4aba2a79.js";class a extends o{defaultMatrix=[1,0,240,0,1,0,241,0,1,0,242,0,1,0,244,0,1,0,243,0,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,249,1,1,0,249,255,1,0,245,1,1,0,245,255]}export{a as Mouse_pan1080_g182_hwtzc28_3395_1k_8k};

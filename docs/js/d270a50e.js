@@ -1,0 +1,1 @@
+import{CommonDongle as e}from"./31e02875.js";import"./index.4aba2a79.js";import"./75d57ed8.js";import"./de3119a2.js";class i extends e{getDeviceIsBoot=async()=>!0;getUSBVersion=async()=>0;getRFVersion=async()=>0}export{i as Donglehelp};

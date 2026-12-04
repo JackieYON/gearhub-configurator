@@ -1,0 +1,1 @@
+import{CommonMSCH585 as m}from"./24a84e1b.js";import"./index.4aba2a79.js";class t extends m{defaultMatrix=[1,0,240,0,1,0,241,0,1,0,242,0,1,0,244,0,1,0,243,0,20,0,1,0,20,0,2,0,10,5,0,0,5,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,249,1,1,0,249,255,1,0,245,1,1,0,245,255]}export{t as Mouse_ry6601_qfn48_xmg_m11_3311_1k_1k_3m};

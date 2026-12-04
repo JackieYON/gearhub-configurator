@@ -1,0 +1,1 @@
+import{C as o}from"./fadce245.js";import"./8fcf6e89.js";import"./index.4aba2a79.js";import"./75d57ed8.js";import"./de3119a2.js";class m extends o{getUSBVersion=async()=>0;getRFVersion=async()=>0;getDeviceIsBoot=async()=>!0}export{m as Pan108KBRFHelp};

@@ -1,0 +1,1 @@
+import{au as m}from"./index.4aba2a79.js";import{C as n}from"./8fcf6e89.js";class d extends n{upgrade=async(e,o)=>{o(0);const t=new m(this.deviceType),s=await t.upgrade_usb(e,65536,10,o);return t.destory(),o(1),s}}export{d as C};

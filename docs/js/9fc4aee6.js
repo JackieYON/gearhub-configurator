@@ -1,0 +1,1 @@
+import{CommonDgCh585 as o}from"./1547aede.js";import"./31e02875.js";import"./index.4aba2a79.js";import"./75d57ed8.js";import"./de3119a2.js";class n extends o{getDeviceIsBoot=async()=>!0;getUSBVersion=async()=>0;getRFVersion=async()=>0}export{n as DongleCh585help};

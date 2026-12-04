@@ -1,0 +1,31 @@
+Draft: Jackie's Yari Pro Configurator
+
+Files for GitHub Pages are in docs/.
+Use an HTTPS Pages URL. On Linux, device HID permissions are still required.
+Brave uses native WebHID; Floorp/Firefox needs the existing WebHID extension and daemon.
+The Yari 3151:503d compatibility correction is built into this copy: no userscript required.
+This origin has separate browser storage: export/import profiles to move them from qmk.top.
+
+Snapshot source: https://qmk.top/v4/
+This is GearHub, not QMK firmware. Vendor and third-party notices remain in the captured files.
+No redistribution license for GearHub itself has been established. This is a local draft,
+not a claim that the vendor code is open source. Do not apply an MIT license to their files.
+
+The V4 editor and its built-in device definitions are captured. The separate V5 driver
+loader is disabled; V5 migration links lead to qmk.top. Vendor cloud APIs, accounts,
+community features, firmware downloads and desktop companion services are not hosted here.
+No hardware settings or firmware are changed by opening this static copy.
+
+Rebuild after downloading:
+  python3 tools/sync_upstream.py
+  python3 tools/prepare_pages.py
+  node tools/test_yari_fix.mjs
+  python3 tools/verify_pages.py
+
+For local preview:
+  python3 -m http.server 18766 --bind 127.0.0.1 --directory docs
+  Open http://127.0.0.1:18766/
+
+For GitHub Pages when redistribution is cleared:
+  Create a repository and push this directory.
+  Settings -> Pages -> Deploy from a branch -> main -> /docs -> Save.

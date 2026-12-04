@@ -1,0 +1,1 @@
+import{C as o}from"./9cc07e0d.js";import"./8fcf6e89.js";import"./index.4aba2a79.js";import"./75d57ed8.js";import"./de3119a2.js";class n extends o{getUSBVersion=async()=>0;getRFVersion=async()=>0;getDeviceIsBoot=async()=>!0}export{n as HelpYc3123};
