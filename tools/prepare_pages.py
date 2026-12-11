@@ -24,11 +24,20 @@ new_company='else{return e==="Fantech"?new URL("../company/company_Fantech",impo
 if new_company not in s:
  assert s.count(old_company)==1,'Company asset path code changed'
  s=s.replace(old_company,new_company)
+s=s.replace('if(bl)return;const g=window.__skin2PreloadSetToDone',
+            'if(bl)return;window.__gearhubStartupComplete?.();const g=window.__skin2PreloadSetToDone')
 p.write_text(s)
-p=SITE/'index.html' ;s=p.read_text()
+p=SITE/'index.html'  ;s=p.read_text()
 s=s.replace('<title>GearHub</title>',"<title>Jackie's Yari Pro Configurator</title>")
 s=re.sub(r'<script>\s*var _hmt.*?</script>','',s,flags=re.S)
-s=s.replace('src="./js/index.4aba2a79.js"','src="./js/index.4aba2a79.js?v=yari-fix-1"')
+revision='startup-fix-2'
+# All chunks import this entry to share React and connection state. Map those
+# imports to the same versioned URL used by the HTML, so it evaluates once.
+s=re.sub(r'(<script type="module" crossorigin src="\./js/index\.4aba2a79\.js)(?:\?[^"\n]*)?("[^>]*></script>)',
+         lambda m: m[1]+'?v='+revision+m[2],s)
+if 'id="gearhub-module-map"' not in s:
+ mapping='<script type="importmap" id="gearhub-module-map">{"imports":{"./js/index.4aba2a79.js":"./js/index.4aba2a79.js?v='+revision+'"}}</script>\n      '
+ s=s.replace('<script type="module" crossorigin',mapping+'<script src="./startup-status.js?v='+revision+'"></script>\n      <script type="module" crossorigin',1)
 p.write_text(s)
 (SITE/'.nojekyll').touch()
 print('Prepared static Pages files with built-in Yari report correction.')
